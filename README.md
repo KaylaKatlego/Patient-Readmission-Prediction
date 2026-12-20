@@ -6,15 +6,11 @@ If a hospital can make a limited number of follow-up calls, can discharge record
 
 In a test sample of 600 admissions, the logistic regression model flagged **432 admissions and identified 125 returns**. Selecting the same number at random would identify about **124.6 returns on average**. The model offered no meaningful advantage for allocating calls.
 
-[Project plan](02-Project-Planning/Readmission_Project_Plan.pdf) · [Python analysis](03-Data-Processing/Readmission.ipynb) · [Full report](04-Project-Presentation/Leroala_K_Readmission_Report.pdf)
-
-![Black and gold project mind map](02-Project-Planning/Readmission_Project_Plan.png)
-
 ## The data
 
 The BrightLearn teaching dataset covers 3,000 hospital admissions. Of these, 866 (28.87%) were followed by a return within 30 days. Each row represents an admission. The outcome does not distinguish planned returns from unexpected ones.
 
-The audit found no missing values, duplicate rows or repeated record IDs. The [data overview](01-Project-Description-and-Raw-Data/Data_Overview.md) describes the fields. The course CSV and individual record previews are excluded from this repository.
+The audit found no missing values, duplicate rows or repeated record IDs. 
 
 ## How the models were compared
 
@@ -46,4 +42,4 @@ Keep the existing follow-up process. Before reconsidering a model, distinguish p
 
 Python · pandas · NumPy · SciPy · scikit-learn · Matplotlib · Seaborn
 
-The notebook includes aggregate outputs and charts. Reproduction requires authorised access to the original BrightLearn CSV. The analysis used random seed 42 and scikit-learn 1.8.0. The report includes references and an AI assistance declaration.
+The notebook includes aggregate outputs and charts.
